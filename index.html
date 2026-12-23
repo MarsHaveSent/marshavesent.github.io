@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Николай Володин, fullstack-аналитик. Открытые проекты по инженерии данных, аналитике и BI, опыт разработки внутренней отчётности в Циан.">
+  <meta name="description" content="Николай Володин, fullstack-аналитик. Проекты по инженерии данных и продуктовой аналитике, опыт разработки BI-отчётности и автоматизации обновлений в Airflow.">
   <title>Николай Володин — Fullstack-аналитик</title>
   <script src="interface.js"></script>
   <link rel="stylesheet" href="style.css">
@@ -13,15 +13,18 @@
   <header class="wrap topbar">
     <a class="brand" href="#top" aria-label="Николай Володин, в начало"><span class="portrait"><img src="assets/nikolay-volodin.jpg" alt="" width="960" height="1280"></span>Николай Володин</a>
     <nav aria-label="Навигация"><a href="#work">Проекты</a><a href="#experience">Опыт</a><a href="#education">Образование</a><a href="#contact">Контакты</a></nav>
-    <button id="theme" type="button" aria-label="Тёмная тема" aria-pressed="false" hidden><span class="theme-disc" aria-hidden="true"></span>Тёмная тема</button>
+    <div class="utilities">
+      <a href="https://github.com/MarsHaveSent" aria-label="GitHub Николая Володина"><i class="icon github" aria-hidden="true"></i><span>GitHub</span></a>
+      <button id="theme" type="button" aria-label="Тёмная тема" aria-pressed="false" hidden><i class="icon sun" aria-hidden="true"></i><i class="icon moon" aria-hidden="true"></i></button>
+    </div>
   </header>
   <main id="main">
     <section class="wrap hero" aria-labelledby="headline">
       <div class="intro">
         <h1 id="headline">Fullstack-<span>аналитик</span></h1>
-        <p class="lead">Проектирую путь от сырых данных до ответа на вопрос. Собираю пайплайны, строю витрины и дашборды, разбираюсь, что стоит за метриками.</p>
-        <div class="actions"><a class="button primary" href="#work">Смотреть проекты</a><a class="button" href="#experience">К опыту</a><a class="button" href="https://github.com/MarsHaveSent">GitHub</a></div>
-        <p class="role">Текущая роль <strong>Middle-аналитик в Циан</strong></p>
+        <p class="role"><span class="sr-only">Текущая роль </span><strong>Middle-аналитик · Аналитическая платформа</strong></p>
+        <p class="lead">Мне интересен весь путь от сбора данных до проверки продуктовых гипотез. В открытых проектах строю пайплайны, анализирую удержание пользователей и разбираю результаты A/B-тестов. Сейчас мои рабочие задачи связаны с BI и Data Governance.</p>
+        <div class="actions"><a class="button primary" href="#work"><i class="icon panels-top-left" aria-hidden="true"></i>Смотреть проекты</a><a class="button" href="#experience"><i class="icon briefcase-business" aria-hidden="true"></i>К опыту</a></div>
       </div>
       <section class="stack" aria-labelledby="stack-title">
         <div class="stack-head">
@@ -29,89 +32,202 @@
           <h2 id="stack-title">Мой стек</h2>
         </div>
         <dl class="stack-list">
-          <div><dt>Продукт</dt><dd>Привлечение и удержание · Когортный анализ · Юнит-экономика</dd></div>
-          <div><dt>Анализ</dt><dd>SQL · Python · Pandas · NumPy · SciPy · Statsmodels</dd></div>
-          <div><dt>Хранение</dt><dd>PostgreSQL · ClickHouse · HDFS · Delta Lake</dd></div>
-          <div><dt>Пайплайны</dt><dd>Airflow · Spark · dbt · Docker · GitHub Actions</dd></div>
-          <div><dt>BI</dt><dd>FineBI · Power BI · DAX · DataLens · Metabase · Excel</dd></div>
+          <div><dt><a href="#experience" title="Сертификация и инциденты" aria-label="Data Governance — Сертификация и инциденты"><i class="icon shield-check" aria-hidden="true"></i><span>Data Governance</span></a></dt><dd>Сертификация метрик&nbsp;· Мониторинг инцидентов и свежести данных</dd></div>
+          <div><dt><a href="#archive-title" title="Исследования и A/B-тесты" aria-label="Анализ — Исследования и A/B-тесты"><i class="icon chart-no-axes-combined" aria-hidden="true"></i><span>Анализ</span></a></dt><dd>SQL&nbsp;· Python&nbsp;· pandas&nbsp;· NumPy&nbsp;· SciPy&nbsp;· statsmodels</dd></div>
+          <div><dt><a href="mobile-game.html#engagement" title="Удержание игроков по когортам" aria-label="Продукт — Удержание игроков по когортам"><i class="icon users" aria-hidden="true"></i><span>Продукт</span></a></dt><dd>Привлечение и удержание&nbsp;· Когорты&nbsp;· Юнит-экономика</dd></div>
+          <div><dt><a href="#marketplace" title="Продажи маркетплейса" aria-label="Хранение — Продажи маркетплейса"><i class="icon database" aria-hidden="true"></i><span>Хранение</span></a></dt><dd>PostgreSQL&nbsp;· ClickHouse&nbsp;· HDFS&nbsp;· Delta Lake</dd></div>
+          <div><dt><a href="#citybikes" title="Сбор данных CityBikes" aria-label="Пайплайны — Сбор данных CityBikes"><i class="icon workflow" aria-hidden="true"></i><span>Пайплайны</span></a></dt><dd>Airflow&nbsp;· Spark&nbsp;· dbt&nbsp;· Docker&nbsp;· GitHub Actions</dd></div>
+          <div><dt><a href="#retail" title="Отчётность в Power BI" aria-label="BI — Отчётность в Power BI"><i class="icon chart-pie" aria-hidden="true"></i><span>BI</span></a></dt><dd>FineBI&nbsp;· Power BI&nbsp;· DAX&nbsp;· DataLens&nbsp;· Metabase&nbsp;· Excel</dd></div>
         </dl>
         <details class="skill-notes">
-          <summary>Методы и учебная практика</summary>
+          <summary>Как применяю инструменты и методы</summary>
           <dl>
-            <div><dt>Продуктовая аналитика</dt><dd>Выбор ключевой метрики продукта (North Star Metric), анализ воронки и удержания по когортам, расчёт юнит-экономики. Для разбора ассортимента и клиентской базы — ABC и RFM, для поиска первопричин изменений — RCA. Пример когортного анализа есть на <a href="mobile-game.html#engagement">экране вовлечённости мобильной игры</a>.</dd></div>
-            <div><dt>Статистика и эксперименты</dt><dd>Теорию вероятностей и математическую статистику изучал в вузе и закреплял на курсах. В <a href="https://github.com/MarsHaveSent/ab_pj">учебном A/B-тесте рекламной ленты</a> формулировал гипотезы, выбирал основные и контрольные метрики, сравнивал группы.</dd></div>
-            <div><dt>Инженерия данных</dt><dd>В инженерном треке Simulative углублённо изучал SQL в PostgreSQL и писал серверный код на PL/pgSQL. Работал в Linux и выполнял задачи в Bash.</dd></div>
-            <div><dt>BI и таблицы</dt><dd>Собирал учебные дашборды в Apache Superset. В Excel работал с Power Query, Power Pivot и мерами DAX.</dd></div>
+            <div>
+              <dt>В работе</dt>
+              <dd>Пишу SQL-запросы, создаю представления и модели данных для дашбордов в FineBI. Настраиваю автоматическое обновление <a href="#experience">отчётности</a> через DAG в Airflow.</dd>
+            </div>
+            <div>
+              <dt>В открытых проектах</dt>
+              <dd>В <a href="#citybikes">CityBikes</a> настроил сбор данных и проверки качества в Airflow. Для <a href="#marketplace">маркетплейса</a> провёл ABC/XYZ-анализ ассортимента и RFM-сегментацию клиентов. В Power BI сравнил <a href="mobile-game.html#engagement">удержание игроков по когортам</a>.</dd>
+            </div>
+            <div>
+              <dt>Статистика и эксперименты</dt>
+              <dd>Изучал теорию вероятностей и математическую статистику в вузе и на курсах. В <a href="https://github.com/MarsHaveSent/ab_pj">учебном A/B-тесте</a> проверил, как порядок объявлений влияет на выручку и кликабельность на разных устройствах.</dd>
+            </div>
+            <div>
+              <dt>Учебная практика</dt>
+              <dd>Разбирал выбор ключевой метрики продукта (NSM), расчёт юнит-экономики и поиск первопричин изменений (RCA). В Simulative писал серверный код на PL/pgSQL, работал с Linux и Bash, собирал дашборды в Apache Superset. В Excel использовал Power Query, Power Pivot и DAX.</dd>
+            </div>
           </dl>
         </details>
       </section>
     </section>
 
     <section id="work" class="projects section"><div class="wrap">
-      <h2>Открытые проекты</h2>
+      <h2>Избранные проекты</h2>
       <article id="citybikes" class="featured">
-        <div class="feature-text"><p class="category">Инженерия данных и BI</p><h3>CityBikes</h3>
-          <p>На каких станциях заканчиваются велосипеды? Собрал данные о велошеринге через API, подготовил витрины в ClickHouse и построил дашборды для анализа спроса и дефицита.</p>
-          <p class="tools">Airflow · Spark · ClickHouse · Metabase</p>
+        <div class="feature-text">
+          <p class="category">Инженерия данных и BI</p>
+          <h3>CityBikes · Спрос на велосипеды</h3>
+          <div class="findings">
+            <p>В какие часы чаще всего берут велосипеды? Настроил сбор данных о станциях 20 сетей Германии через API раз в 10 минут. Спрос оценивал по изменению числа доступных велосипедов.</p>
+            <p>В будни чаще всего брали велосипеды <strong>около 8 утра и с 17 до 18 часов</strong>. При расчёте исключил дни с длительными перерывами в обновлении данных.</p>
+            <p>Развернул весь стек на сервере с 8 ГБ памяти. После настройки параллелизма в Spark обработка данных и расчёт витрины ускорились <strong>в 2,5–3 раза</strong>.</p>
+          </div>
+          <p class="tools"><span>Airflow</span><span>Spark</span><span>ClickHouse</span><span>Metabase</span></p>
           <div class="links"><a href="https://github.com/MarsHaveSent/citybikes-de-pipeline/blob/HEAD/docs/screenshots/README.md">Галерея дашбордов</a><a href="https://github.com/MarsHaveSent/citybikes-de-pipeline">Код и разбор</a></div>
         </div>
-        <a class="preview bike-preview" href="assets/citybikes.webp" aria-label="Увеличить снимок дашборда CityBikes"><img width="1577" height="564" src="assets/citybikes.webp" alt="Фрагмент отчёта Metabase по станциям велошеринга"></a>
+          <figure class="showcase bike">
+            <a class="preview" href="assets/citybikes.webp" aria-label="Увеличить изображение"><img width="1577" height="564" src="assets/citybikes.webp" alt="Карта популярных станций, на которых часто заканчиваются велосипеды"><i class="icon zoom-in" aria-hidden="true"></i></a>
+            <figcaption class="choices">
+              <a href="assets/citybikes.webp" data-description="Карта популярных станций, на которых часто заканчиваются велосипеды" aria-current="true">Станции</a>
+              <a href="assets/metabase-2-2.png" data-description="Оценка спроса на велосипеды по часам в будни и выходные">Спрос по часам</a>
+              <a href="assets/datalens-history-1.png" data-description="История загрузок и состояние данных в DataLens">Мониторинг</a>
+              <a href="assets/airflow-graph.png" data-description="Последовательность задач пайплайна в Airflow">Airflow</a>
+            </figcaption>
+          </figure>
       </article>
       <div class="pair">
-        <article class="project"><a class="preview retail-preview" href="assets/retail.webp" aria-label="Увеличить снимок отчёта сети «Соседушка»"><img loading="lazy" src="assets/retail.webp" width="1281" height="799" alt="Обзор продаж сети с динамикой выручки и сравнением магазинов"></a>
+        <article id="retail" class="project">
+          <figure class="showcase retail">
+            <a class="preview" href="assets/retail.webp" aria-label="Увеличить изображение"><img loading="lazy" src="assets/retail.webp" width="1281" height="799" alt="Обзор продаж сети с динамикой выручки и сравнением магазинов"><i class="icon zoom-in" aria-hidden="true"></i></a>
+            <figcaption class="choices">
+              <a href="assets/retail.webp" data-description="Обзор продаж сети с динамикой выручки и сравнением магазинов" aria-current="true">Продажи</a>
+              <a href="assets/02-details.png" data-description="Детализация продаж по магазинам и категориям товаров">Магазины</a>
+              <a href="assets/03-model.png" data-description="Связи таблиц в модели Power BI">Модель данных</a>
+            </figcaption>
+          </figure>
           <div class="project-body"><p class="category">Бизнес-аналитика</p><h3>За счёт чего выросла «Соседушка»?</h3>
-            <p>Разложил рост выручки сети на число покупок и средний чек. По данным проекта, выручка выросла на 9,8% год к году. Основной вклад дал рост числа чеков на 6,8%.</p>
-            <p class="tools">Power BI · DAX · Power Query</p><a class="textlink" href="https://github.com/MarsHaveSent/sosedushka-powerbi-dashboard">Посмотреть разбор</a></div>
+            <p>В Power BI разложил рост выручки сети за 2025 год на два фактора. Основной вклад в рост выручки на <strong>9,8%</strong> дало число покупок — оно выросло на 6,8%. Средний чек увеличился на 2,8%.</p>
+            <p>Во втором полугодии рост выручки замедлился с 12,5% до 7,3% год к году. Выделил три магазина, где годовой рост составил всего 0,9–3,9%.</p>
+            <p class="tools"><span>Power BI</span><span>DAX</span><span>Power Query</span></p><a class="textlink" href="https://github.com/MarsHaveSent/sosedushka-powerbi-dashboard">Посмотреть разбор</a></div>
         </article>
-        <article class="project"><a class="preview market-preview" href="assets/marketplace.webp" aria-label="Увеличить снимок отчёта по ассортименту"><img loading="lazy" src="assets/marketplace.webp" width="1600" height="1204" alt="Дашборд Metabase с анализом ассортимента маркетплейса"></a>
-          <div class="project-body"><p class="category">Пайплайн и аналитика продаж</p><h3>Продажи маркетплейса</h3>
-            <p>Настроил ежедневную загрузку продаж из API в PostgreSQL. На витринах dbt собрал отчёты для анализа ассортимента и оценки ценности клиента за всё время покупок.</p>
-            <p class="tools">PostgreSQL · Airflow · dbt · Metabase</p><a class="textlink" href="https://github.com/MarsHaveSent/marketplace-sales-pipeline">Код и дашборды</a></div>
+        <article id="marketplace" class="project">
+          <figure class="showcase market">
+            <a class="preview" href="assets/marketplace.webp" aria-label="Увеличить изображение"><img loading="lazy" src="assets/marketplace.webp" width="1600" height="1204" alt="Дашборд Metabase с анализом ассортимента маркетплейса"><i class="icon zoom-in" aria-hidden="true"></i></a>
+            <figcaption class="choices">
+              <a href="assets/marketplace.webp" data-description="Дашборд Metabase с анализом ассортимента маркетплейса" aria-current="true">Ассортимент</a>
+              <a href="assets/metabase_executive.png" data-description="Динамика выручки и заказов в Metabase">Выручка</a>
+              <a href="assets/metabase_customers.png" data-description="Клиенты маркетплейса, LTV и сегментация по RFM">Клиенты</a>
+            </figcaption>
+          </figure>
+          <div class="project-body"><p class="category">Аналитика маркетплейса</p><h3>Какая доля товаров даёт 80% выручки?</h3>
+            <p>Настроил ежедневную загрузку продаж из API в PostgreSQL через Airflow. Подготовил витрины в dbt и ранжировал товары по выручке за 2023 год.</p>
+            <p>По данным за год 80% выручки принесли <strong>53% товаров</strong>. Чтобы понять, какие позиции со схожей выручкой продаются регулярно, дополнил ABC-анализ оценкой стабильности спроса по методу XYZ.</p>
+            <p class="tools"><span>PostgreSQL</span><span>Airflow</span><span>dbt</span><span>Metabase</span></p><a class="textlink" href="https://github.com/MarsHaveSent/marketplace-sales-pipeline">Код и дашборды</a></div>
         </article>
       </div>
-      <section class="archive" aria-labelledby="archive-title">
-        <h3 id="archive-title">Другие проекты</h3>
-        <ul>
-          <li><strong><a href="https://github.com/MarsHaveSent/ab_pj">A/B-тест рекламной ленты</a></strong><span>Сравнение вариантов ленты по доходности и кликам.</span><small>GitHub</small></li>
-          <li><strong><a href="https://github.com/MarsHaveSent/statistic_pj">Поездки Citi Bike в Нью-Йорке</a></strong><span>Сезонность и различия между подписчиками и разовыми клиентами.</span><small>GitHub</small></li>
-          <li><strong><a href="https://colab.research.google.com/drive/1tVSZ5hcARD0VRZUVgtv9ojT1x3o4q6z9?usp=sharing">Эффективность сети кофеен</a></strong><span>Выручка по точкам, категориям и времени суток.</span><small>Colab</small></li>
-          <li><strong><a href="https://colab.research.google.com/drive/16OEfDp-gGdJgy-CE1GxliCJMaCMTjPXS">Кассовые сборы 5 000 фильмов</a></strong><span>Разведочный анализ сборов, жанров и продолжительности фильмов.</span><small>Colab</small></li>
-          <li id="mobile-game"><strong><a href="mobile-game.html">Метрики мобильной игры</a></strong><span>Пять экранов о выручке, когортном удержании и окупаемости каналов.</span><small>Power BI</small></li>
-          <li><strong><a href="https://datalens.yandex/1lxubpe3polup">Отчётность для консалтинга</a></strong><span>Два источника данных в одном управленческом дашборде.</span><small>DataLens</small></li>
-          <li><strong><a href="https://github.com/MarsHaveSent/sf_etl_plus_pj">Статистика учебной платформы</a></strong><span>Загрузка из API в PostgreSQL и отчёты в Google Sheets.</span><small>GitHub</small></li>
-          <li><strong><a href="https://github.com/MarsHaveSent/automation_and_deploy">Автоматизация отчётов о продажах</a></strong><span>Загрузка CSV и обработка продаж по расписанию.</span><small>GitHub</small></li>
-        </ul>
-      </section>
     </div></section>
 
-    <section id="experience" class="wrap section split"><div><h2>Опыт в Циан</h2><p class="aside">От стажировки до позиции middle.<br>BI и управление данными.</p></div>
+    <section id="experience" class="wrap section split">
+      <div>
+        <h2>Опыт работы</h2>
+        <p class="aside">Циан · Направление аналитической платформы</p>
+        <dl class="career">
+          <div>
+            <dt>Аналитик · Middle</dt>
+            <dd><time datetime="2026-12">Декабрь 2026</time> — настоящее время</dd>
+            <dd>Группа развития аналитических решений и бизнес-анализа</dd>
+            <dd>Подключаю разработанные на стажировке отчёты к рабочим источникам данных. Самостоятельно настраиваю их обновление по расписанию через DAG в Airflow.</dd>
+          </div>
+          <div>
+            <dt>Аналитик-стажёр</dt>
+            <dd><time datetime="2026-04">Апрель</time> — <time datetime="2026-11">ноябрь 2026</time></dd>
+            <dd>Разработал три системы отчётности в FineBI. Писал SQL-запросы, создавал представления и проектировал модели данных. Витрины готовили инженеры данных.</dd>
+          </div>
+        </dl>
+      </div>
       <div class="cases">
-        <details open><summary>Отчётность для владельцев FineBI</summary><div>
-          <p>Изучил данные внутреннего BI-сервиса, обсудил с владельцами задачи команды и спроектировал три дашборда в FineBI. Они показывают активность пользователей и использование лицензий, выпуск отчётов и свежесть датасетов.</p>
-          <p>Дашборд обновлений помог коллеге, отвечающему за стабильность сервиса, обнаружить сбой в инкрементальной загрузке через Airflow. Команда исправила его в проде. Теперь датасеты снова обновляются инкрементально.</p>
-        </div></details>
-        <details><summary>Инциденты в аналитике</summary><div><p>Подготовил два дашборда. Тимлиды могут увидеть открытые и закрытые инциденты своей команды и перейти к деталям. Для руководителей аналитики собрал обзор по критическим инцидентам и годовому порогу. В отчётности также учёл ведение карточек и заполнение разборов после инцидентов.</p></div></details>
-        <details><summary>Сертификация метрик</summary><div><p>Собрал для бизнес-аналитиков и тимлида воронку сертификации метрик по этапам и вертикалям команд с планом на 2026 год. Предложил концепцию непрерывной сертификации, чтобы сократить ручные согласования.</p></div></details>
+        <h3>Рабочие задачи</h3>
+        <details open>
+          <summary>Мониторинг BI-платформы FineBI</summary>
+          <div>
+            <p>Обсудил с владельцами платформы, что им нужно знать о работе сервиса. Изучил доступные данные и предложил три направления анализа — использование лицензий, выпуск отчётов и свежесть данных. Для каждого собрал дашборд в FineBI.</p>
+            <p>В дашборде обновлений сопоставил расписание загрузок со свежестью датасетов. Отдельно показал, какие загрузки запускает сама платформа, а какие — Airflow.</p>
+            <p><strong>Дашборд помог коллеге обнаружить сбой в инкрементальной загрузке через Airflow.</strong> Команда устранила причину, и датасеты снова обновляются инкрементально.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Мониторинг инцидентов для тимлидов и руководителей аналитики</summary>
+          <div>
+            <p>Собрал два дашборда под разные задачи. Тимлид видит, какие инциденты затрагивают его команду, сколько из них ещё открыты и как меняется их число. Из сводки можно перейти к отдельному инциденту.</p>
+            <p>Для руководителей аналитики сопоставил число критических инцидентов по всему отделу с годовым порогом. По разбивке видно, где остаётся больше всего открытых инцидентов. Отдельно показал полноту карточек и наличие разборов причин (postmortem).</p>
+          </div>
+        </details>
+        <details>
+          <summary>Сертификация метрик</summary>
+          <div>
+            <p>Бизнес-аналитикам и тимлиду, которые согласуют метрики, нужно было видеть прогресс по командам. Собрал воронку сертификации и добавил разбивку по вертикалям. По ней можно сверить объём работ с планом на 2026 год и увидеть, на каком этапе накопились заявки.</p>
+            <p><strong>Предложил модель непрерывной сертификации.</strong> При изменении формулы или источника система могла бы автоматически уведомлять владельца метрики и давать ему время на проверку до пересмотра статуса.</p>
+          </div>
+        </details>
       </div>
     </section>
-    <section id="education" class="wrap section split"><div><h2>Образование</h2></div>
-      <dl class="education">
-        <div><dt>Воронежский государственный университет</dt><dd>Бакалавриат · Механика и математическое моделирование</dd></div>
-        <div><dt>Томский государственный университет</dt><dd>Диплом о профессиональной переподготовке · Аналитика данных</dd><dd><a href="assets/certificates/tsu-analytics.jpg">Сертификат об окончании программы</a></dd></div>
-        <div><dt>Т-Образование</dt><dd>Т-Интенсив по Data, лето 2026. <a href="assets/certificates/t-data.pdf">Диплом Т-Интенсива</a></dd><dd>Т-Академия · Алгоритмы и структуры данных, 10/10. <a href="assets/certificates/t-algorithms.pdf">Диплом Т-Академии</a></dd></div>
-        <div><dt>VK · Прикладная аналитика данных</dt><dd>2026 · 108 академических часов, 19 занятий. Итоговый результат — 101,3 из 105 баллов. <a href="assets/certificates/vk-analytics.pdf">Сертификат VK</a></dd></div>
-        <div id="simulative">
-          <dt>Simulative · Fullstack-аналитик</dt>
-          <dd>Профессиональная переподготовка · 923 часа. Квалификация «Аналитик данных».</dd>
-          <dd>Анализ данных, BI и инженерия данных. <a href="assets/certificates/simulative-fullstack.pdf">Диплом и приложение</a></dd>
+    <section class="projects section" aria-labelledby="archive-title">
+      <div class="wrap archive">
+        <h2 id="archive-title">Другие проекты</h2>
+        <div class="filters" role="group" aria-label="Направление проекта" hidden></div>
+        <ul>
+          <li data-group="Статистика"><strong><a href="https://github.com/MarsHaveSent/ab_pj">A/B-тест рекламной ленты</a></strong><span>В учебном тесте выручка на сессию выросла на 27,7% на мобильных устройствах. На десктопе значимого роста не было.</span><small>GitHub</small></li>
+          <li data-group="Статистика"><strong><a href="https://github.com/MarsHaveSent/statistic_pj">Длительность поездок Citi Bike</a></strong><span>Разовые пользователи ездили дольше подписчиков. Разница между группами оказалась больше сезонной.</span><small>GitHub</small></li>
+          <li data-group="Аналитика"><strong><a href="https://colab.research.google.com/drive/1tVSZ5hcARD0VRZUVgtv9ojT1x3o4q6z9?usp=sharing">Эффективность сети кофеен</a></strong><span>На стажировке в Data Driven проанализировал свыше 20 тыс. транзакций. На 20% ассортимента пришлось 65% выручки.</span><small>Colab</small></li>
+          <li data-group="Аналитика"><strong><a href="https://colab.research.google.com/drive/16OEfDp-gGdJgy-CE1GxliCJMaCMTjPXS">Кассовые сборы 5 000 фильмов</a></strong><span>Сравнил сборы по жанрам и показал, как отдельные кассовые хиты смещают среднее.</span><small>Colab</small></li>
+          <li data-group="BI" id="mobile-game"><strong><a href="mobile-game.html">Метрики мобильной игры</a></strong><span>Сравнил удержание по когортам, стоимость привлечения и окупаемость рекламных каналов.</span><small>Power BI</small></li>
+          <li data-group="BI"><strong><a href="https://datalens.yandex/1lxubpe3polup">Отчётность для консалтинга</a></strong><span>Объединил два источника и перенёс в DataLens пять расчётов, которые раньше выполняли в Excel.</span><small>DataLens</small></li>
+          <li data-group="Инженерия данных"><strong><a href="https://github.com/MarsHaveSent/sf_etl_plus_pj">Статистика учебной платформы</a></strong><span>Автоматизировал сбор статистики из API, проверку данных и выгрузку отчётов в Google Sheets.</span><small>GitHub</small></li>
+          <li data-group="Инженерия данных"><strong><a href="https://github.com/MarsHaveSent/automation_and_deploy">Автоматизация отчётов о продажах</a></strong><span>Настроил ежедневную загрузку CSV в базу данных и запуск отчётов по расписанию.</span><small>GitHub</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education" class="wrap section">
+      <h2>Образование</h2>
+      <div>
+        <dl class="education">
+          <div>
+            <dt>Воронежский государственный университет</dt>
+            <dd>Бакалавриат · Механика и математическое моделирование</dd>
+          </div>
+          <div id="simulative">
+            <dt>Simulative · Fullstack-аналитик</dt>
+            <dd>Профессиональная переподготовка, 2025–2026 · 923 часа</dd>
+            <dd>Анализ данных, BI и инженерия данных. Квалификация «Аналитик данных». <a href="assets/certificates/simulative-fullstack.pdf">Диплом и приложение</a></dd>
+          </div>
+          <div>
+            <dt>Томский государственный университет</dt>
+            <dd>Профессиональная переподготовка по программе «Аналитика данных». <a href="assets/certificates/tsu-analytics.jpg">Сертификат об окончании программы</a></dd>
+          </div>
+        </dl>
+        <dl class="courses">
+          <div>
+            <dt>Профессиональные программы</dt>
+            <dd>Т-Академия · Алгоритмы и структуры данных, 10/10. <a href="assets/certificates/t-algorithms.pdf">Диплом Т-Академии</a></dd>
+            <dd>Т-Интенсив по Data · Лето 2026. <a href="assets/certificates/t-data.pdf">Диплом Т-Интенсива</a></dd>
+            <dd>VK · Прикладная аналитика данных, 108 часов, 101,3 из 105 баллов. <a href="assets/certificates/vk-analytics.pdf">Сертификат VK</a></dd>
+            <dd>Академия аналитиков Авито · Прикладная статистика</dd>
+          </div>
+        </dl>
+        <div class="cases">
+          <details>
+            <summary>Дополнительные курсы и интенсивы</summary>
+            <div>
+              <p>Stepik · Теория вероятностей, 85%. <a href="https://stepik.org/cert/2858231">Сертификат</a></p>
+              <p>Яндекс Практикум · Yandex DataLens. Онлайн-марафон DATAYOGA.</p>
+            </div>
+          </details>
         </div>
-        <div><dt>Stepik · Теория вероятностей</dt><dd>19 мая 2025 · Результат 85%. <a href="https://stepik.org/cert/2858231">Сертификат</a></dd></div>
-        <div><dt>IT Purple Hack 2026</dt><dd>Участник хакатона · Апрель 2026. <a href="assets/certificates/purple-hack.pdf">Сертификат участника</a></dd></div>
-        <div><dt>Английский язык</dt><dd>Upper Intermediate (B2). <a href="assets/certificates/skyeng-b2.jpg">Сертификат Skyeng</a></dd></div>
-        <div><dt>Дополнительные курсы и интенсивы</dt><dd>Прикладная статистика — Академия аналитиков Авито. Yandex DataLens — Яндекс Практикум. Онлайн-марафон — DATAYOGA.</dd></div>
-      </dl>
+      </div>
+    </section>
+    <section id="about" class="wrap section split">
+      <div class="about-photo"><img loading="lazy" src="assets/nikolay-volodin.jpg" alt="Николай Володин" width="960" height="1280"></div>
+      <div>
+        <h2>Обо мне</h2>
+        <p>Мне нравится проектировать системы, которые экономят коллегам время. Сначала разбираюсь, как устроена работа команды и что приходится делать вручную изо дня в день. От этого зависит, какие данные собирать и что автоматизировать.</p>
+        <p class="aside">Для меня хороший отчёт начинается с надёжных данных. Хочу понимать, откуда взялась цифра, как её посчитали и когда обновили. А в самом дашборде люблю творческую часть — подбирать графики, цвет и композицию так, чтобы главное было видно с первого взгляда.</p>
+        <p class="aside">Английский — Upper Intermediate (B2). <a href="assets/certificates/skyeng-b2.jpg">Сертификат Skyeng</a></p>
+      </div>
     </section>
   </main>
-  <footer id="contact"><div class="wrap footer"><h2>Связаться</h2><div class="links"><a href="https://t.me/marshavesent">Telegram</a><a href="https://github.com/MarsHaveSent">GitHub</a></div></div></footer>
+  <footer id="contact"><div class="wrap footer"><div><h2>Связаться</h2><a class="home" href="#top">Николай Володин</a></div><div class="links"><a href="https://t.me/marshavesent"><i class="icon send" aria-hidden="true"></i>Telegram</a><a href="https://github.com/MarsHaveSent"><i class="icon github" aria-hidden="true"></i>GitHub</a></div></div></footer>
 </body>
 </html>

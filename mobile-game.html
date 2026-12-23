@@ -13,12 +13,15 @@
   <header class="wrap topbar">
     <a class="brand" href="index.html#top" aria-label="Николай Володин, в начало"><span class="portrait"><img src="assets/nikolay-volodin.jpg" alt="" width="960" height="1280"></span>Николай Володин</a>
     <nav aria-label="Навигация"><a href="index.html#work">Проекты</a><a href="index.html#experience">Опыт</a><a href="index.html#education">Образование</a><a href="index.html#contact">Контакты</a></nav>
-    <button id="theme" type="button" aria-label="Тёмная тема" aria-pressed="false" hidden><span class="theme-disc" aria-hidden="true"></span>Тёмная тема</button>
+    <div class="utilities">
+      <a href="https://github.com/MarsHaveSent" aria-label="GitHub Николая Володина"><i class="icon github" aria-hidden="true"></i><span>GitHub</span></a>
+      <button id="theme" type="button" aria-label="Тёмная тема" aria-pressed="false" hidden><i class="icon sun" aria-hidden="true"></i><i class="icon moon" aria-hidden="true"></i></button>
+    </div>
   </header>
   <main id="main" class="wrap gallery">
     <a class="back-link" href="index.html#mobile-game">К списку проектов</a>
     <h1>Метрики мобильной игры</h1>
-    <p class="lead">Отчёт в Power BI за 2023 год. Собрал на пяти страницах показатели продукта, от дохода на игрока до удержания когорт и стоимости привлечения. Каждый снимок можно открыть в полном размере.</p>
+    <p class="lead">В Power BI собрал пять страниц о мобильной игре за 2023 год. Начал с динамики выручки и активности, затем сравнил покупки, удержание и стоимость привлечения по каналам. Каждый снимок открывается в полном размере.</p>
     <nav class="screen-links" aria-label="Экраны отчёта">
       <a href="#overview">Обзор</a>
       <a href="#monetization">Монетизация</a>
@@ -28,27 +31,27 @@
     </nav>
     <section id="overview" class="game-screen">
       <h2>Обзор</h2>
-      <p>Как менялись выручка, число сессий и регистрации в течение 2023 года? На одном экране собраны месячная динамика и ключевые показатели игры — ARPU, ARPPU, DAU, CAC и доля активаций.</p>
+      <p>С марта по октябрь месячная выручка выросла с 260 до 420 тыс. долларов. За тот же период число регистраций почти не изменилось. Чтобы понять, за счёт чего выросла выручка, я сопоставил её с числом покупок.</p>
       <a href="assets/mobile-game/overview.png" aria-label="Открыть экран «Обзор» в полном размере"><img src="assets/mobile-game/overview.png" width="1443" height="812" alt="Сводный экран с динамикой выручки, сессий и регистраций и распределением рекламных касаний." loading="lazy"></a>
     </section>
     <section id="monetization" class="game-screen">
       <h2>Монетизация</h2>
-      <p>Сколько тратит платящий пользователь и какие покупки приносят выручку? Здесь собраны ARPU и ARPPU, доля платящих, средний чек и разбивки по продуктам, платформам и странам.</p>
+      <p>С марта по октябрь число покупок выросло с 43 до 68 тысяч. Выручка на одну покупку в эти месяцы была близкой — около 6 долларов. Рост выручки за этот период в основном объясняется числом покупок.</p>
       <a href="assets/mobile-game/monetization.png" aria-label="Открыть экран «Монетизация» в полном размере"><img src="assets/mobile-game/monetization.png" width="1440" height="813" alt="График выручки и продаж по месяцам, столбцы по типам покупок и карта выручки по странам." loading="lazy"></a>
     </section>
     <section id="engagement" class="game-screen">
       <h2>Вовлечённость</h2>
-      <p>Как меняется удержание игроков после регистрации? Строки таблицы — месячные когорты, столбцы — дни наблюдения от первого до девяностого. Рядом — DAU, MAU и распределение сессий по часам.</p>
+      <p>Сгруппировал игроков по месяцу регистрации и сравнил удержание на одинаковых сроках. Для 90-го дня важно брать только те когорты, за которыми можно было наблюдать все 90 дней. У последних когорт ноль в таблице может означать, что срок наблюдения ещё не истёк.</p>
       <a href="assets/mobile-game/engagement.png" aria-label="Открыть экран «Вовлечённость» в полном размере"><img src="assets/mobile-game/engagement.png" width="1442" height="813" alt="Таблица удержания по когортам, динамика сессий и активность игроков по платёжным сегментам." loading="lazy"></a>
     </section>
     <section id="marketing" class="game-screen">
       <h2>Маркетинг</h2>
-      <p>Как различаются стоимость привлечения и окупаемость каналов? В экране сопоставлены CPT, CPI, CAC и ROMI для AppLovin и AdWords, а ниже показана динамика касаний.</p>
+      <p>В отчёте стоимость привлечения клиента через AppLovin составила 3 доллара, через AdWords — 6 долларов. По окупаемости маркетинговых вложений (ROMI) AppLovin тоже лидировал — 1 040% против 279%.</p>
       <a href="assets/mobile-game/marketing.png" aria-label="Открыть экран «Маркетинг» в полном размере"><img src="assets/mobile-game/marketing.png" width="1441" height="809" alt="Сравнение рекламных каналов по стоимости привлечения, ROMI и числу касаний." loading="lazy"></a>
     </section>
     <section id="audience" class="game-screen">
       <h2>Аудитория</h2>
-      <p>Откуда приходят игроки? На этом экране можно сопоставить регистрации по каналам, распределение пользователей по странам и платёжным сегментам.</p>
+      <p>На органический канал пришлось 93% регистраций. На обзорном экране его доля среди рекламных касаний — около 33%. У этих показателей разные знаменатели, поэтому для оценки вклада канала важно уточнить, какое действие мы считаем.</p>
       <a href="assets/mobile-game/audience.png" aria-label="Открыть экран «Аудитория» в полном размере"><img src="assets/mobile-game/audience.png" width="1434" height="811" alt="Распределение регистраций по каналам, аудитория по странам и сегментам, график регистраций по месяцам." loading="lazy"></a>
     </section>
     <a class="button" href="index.html#mobile-game">Вернуться к проектам</a>
